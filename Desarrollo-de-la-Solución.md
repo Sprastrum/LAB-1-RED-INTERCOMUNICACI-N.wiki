@@ -1,0 +1,1 @@
+Este es un archivo explicativo de como solucionamos el reto propuesto en la clase Redes y Comunicación.
