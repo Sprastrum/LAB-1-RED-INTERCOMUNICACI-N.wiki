@@ -1,1 +1,1 @@
-.
+En conclusión, aunque tuvimos nuestros problemas, al final pudimos resolver el problema inicial, con algunos desafíos en el camino, o problemas con algunos conceptos. A pesar de eso, logramos llevar una solución que a nuestro parecer, cubre todo lo requerido. Además, de no solo crearla, si no aprendimos nuevas cosas del programa, y del curso de Redes y Comunicaciones.
